@@ -1,0 +1,263 @@
+ *{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    color: rgb(0, 175, 0);
+}
+body{
+    height: 100%;
+}
+.fh1{
+    padding-top: 100px;
+}
+.sh1{
+    margin-top: 50px;
+    padding: 20px;
+}
+input{
+    margin: 0px 20px 20px 20px;
+    width: 65%;
+    height: 6%;
+    display: flex;
+    align-items: center;
+    border: 1px solid ;
+    border-radius: 7px;
+    font-size: 20px;
+    background-color: black;
+}
+main{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    
+}
+.simg{
+    margin: 0px;
+    width: 300px !important;
+    height: 200px !important;
+    border-radius: 12px;
+}
+.container{
+    width: auto;
+    /* display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap; */
+    display: grid !important;
+    grid-template-columns: 2fr 2fr 2fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 10px 5px;
+}
+h1{
+    background-color: none !important;
+}
+.card{
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    border: 2px solid ;
+    border-radius: 20px;
+    box-shadow: 0px 2px 10px 7px green;
+}
+.cardp{
+    font-size: 20px;
+}
+p{
+    font-size: 20px;
+}
+.founder{
+    width: 100%;
+    /* background-color: blue; */
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+    padding: 20px;
+    gap: 40px;
+    
+}
+.fndrimg{
+    margin: 0px;
+    height: 600px;
+    width: 450px;
+    box-shadow: 0px 2px 30px 7px green;
+}
+/* --------------------------------- */
+#callB{
+    background-color: rgb(0, 182, 0);
+    border: 4px solid rgb(0, 85, 0);
+    font-weight: 900;
+}
+.maindiv{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100% !important;
+    background-color: black;
+    flex-direction: column;
+    background-image: url(https://t3.ftcdn.net/jpg/21/51/02/70/360_F_2151027037_sSrzDeAYXjvdecSaRbS3Q4FwjGGti3T5.jpg);
+}
+a{
+    text-decoration: none;
+    font-size: 25px;
+    color: black;
+    font-weight: 700;
+}
+button {
+    width: 100px;
+    height: 40px;
+    background-color: green;
+    border: 3px solid black;
+    color: black;
+    font-size: 20px;
+    border-radius: 7px;
+    box-shadow: 0px 2px 10px 7px green;
+}
+.btn{
+    width: auto;
+}
+.btn:hover{
+    transform: scale(1.1);
+}
+.burger:active{
+    transform: scale(0.9);
+}
+.burger:hover{
+    transform: scale(1.1);
+}
+.btn:active{
+    transform: scale(0.9);
+}
+a:hover{
+    color: greenyellow;
+}
+.inhimg{
+    height: 49px;
+    width: auto;
+    margin-left: 20px;
+    border: 1px solid green;
+}
+header{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    height: 50px;
+    position: fixed;
+    align-items: center;
+    background-color: green;
+    box-shadow: 0px 4px 10px 7px green;
+}
+nav{
+    width: 40%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-right: 20px;
+}
+footer{
+    color: greenyellow;
+    font-weight: 700;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 20px;
+}
+
+.opened{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+.burger{
+    display: none;
+}
+
+.closed{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    background: green;
+}
+@media (max-width:1100px) {
+    .container{
+        display: flex !important;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+    .card{
+        width:400px ;
+        height: 400px;
+    }
+}
+@media (max-width:1050px) {
+    nav{
+        width: 60%;
+    }
+}
+@media (max-width:700px) {
+    .fndrimg{
+        height: 500px;
+        width: 350px;
+    }
+
+    footer{
+        flex-wrap: wrap;
+    }
+
+
+    .burger{
+        display: block;
+        width: 45px;
+    }
+
+    nav {
+        width: auto;
+    }
+
+    .closed {
+        display: none;
+    }
+
+    .opened {
+        height: 200px;
+        display: flex;
+        position: absolute;
+        top: 50px;
+        right: 0;
+        width: 100%;
+        background-color: green;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-evenly;
+        border-top: 1px solid black;
+        box-shadow: 0px 4px 10px 7px green;
+    }
+
+}
+@media (max-width:450px){
+    .fndrimg{
+        width:275px ;
+        height: 425px;
+    }
+    .card{
+        width:275px ;
+    }
+    .simg{
+        width: 250px !important;
+        height: 200px !important;
+    }
+    p{
+        font-size: 16px;
+        max-width: 285px;
+    }
+}
+/* -------------------------------- */
